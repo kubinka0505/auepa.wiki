@@ -57,7 +57,7 @@ Each value is linked with its emojipedia page.
 ### AU-KDDI
 [`F`](https://emojipedia.org/au-kddi/type-/), [`D3`](https://emojipedia.org/au-kddi/type-d-3/), [`D2`](https://emojipedia.org/au-kddi/type-d-2/), [`D1`](https://emojipedia.org/au-kddi/type-d-1/), [`C2`](https://emojipedia.org/au-kddi/type-c-2/), [`B3`](https://emojipedia.org/au-kddi/type-b-3/), [`B2`](https://emojipedia.org/au-kddi/type-b-2/), [`A2`](https://emojipedia.org/au-kddi/type-a-2/)
 
-### [Discord](https://github.com/kubinka0505/auepa/wiki/Styles#Vendors)
+### [Discord](https://github.com/kubinka0505/auepa/wiki/Image-Styles#Vendors)
 
 ### Docomo
 [`2013`](https://emojipedia.org/docomo/2013/), [`2006`](https://emojipedia.org/docomo/2006/), [`2002`](https://emojipedia.org/docomo/2002/), [`2001`](https://emojipedia.org/docomo/2001/), [`2000`](https://emojipedia.org/docomo/2000/), [`1999`](https://emojipedia.org/docomo/1999/)
@@ -77,7 +77,7 @@ Each value is linked with its emojipedia page.
 ### HTC
 [`sense-8`](https://emojipedia.org/htc/sense-8/), [`sense-7`](https://emojipedia.org/htc/sense-7/)
 
-### [Instagram](https://github.com/kubinka0505/auepa/wiki/Styles#Unused)
+### [Instagram](https://github.com/kubinka0505/auepa/wiki/Image-Styles#Unused)
 
 ### JoyPixels
 [`6.0`](https://emojipedia.org/joypixels/6.0/), [`5.5`](https://emojipedia.org/joypixels/5.5/), [`5.0`](https://emojipedia.org/joypixels/5.0/), [`4.5`](https://emojipedia.org/joypixels/4.5/), [`4.0`](https://emojipedia.org/joypixels/4.0/), [`3.1`](https://emojipedia.org/joypixels/3.1/), [`3.0`](https://emojipedia.org/joypixels/3.0/), [`2.2.5`](https://emojipedia.org/joypixels/2.2.5/), [`2.2.4`](https://emojipedia.org/joypixels/2.2.4/), [`2.2`](https://emojipedia.org/joypixels/2.2/), [`2.1`](https://emojipedia.org/joypixels/2.1/), [`2.0`](https://emojipedia.org/joypixels/2.0/), [`1.0`](https://emojipedia.org/joypixels/1.0/)
@@ -85,33 +85,33 @@ Each value is linked with its emojipedia page.
 ### LG
 [`G5`](https://emojipedia.org/lg/g5/), [`G4`](https://emojipedia.org/lg/g4/), [`G3`](https://emojipedia.org/lg/g3/)
 
-### [LinkedIn](https://github.com/kubinka0505/auepa/wiki/Styles#Unused)
+### [LinkedIn](https://github.com/kubinka0505/auepa/wiki/Image-Styles#Unused)
 
-### [Messenger](https://github.com/kubinka0505/auepa/wiki/Styles#Defaults)
+### [Messenger](https://github.com/kubinka0505/auepa/wiki/Image-Styles#Defaults)
 
 ### Microsoft
 [`10may19`](https://emojipedia.org/microsoft/windows-10-may-2019-update/), [`10oct18`](https://emojipedia.org/microsoft/windows-10-october-2018-update/), [`10apr18`](https://emojipedia.org/microsoft/windows-10-april-2018-update/), [`10fc`](https://emojipedia.org/microsoft/windows-10-fall-creators-update/), [`10c`](https://emojipedia.org/microsoft/windows-10-creators-update/), [`10a`](https://emojipedia.org/microsoft/windows-10-anniversary-update/), [`10`](https://emojipedia.org/microsoft/windows-10/), [`8.1`](https://emojipedia.org/microsoft/windows-8.1/), [`8.0`](https://emojipedia.org/microsoft/windows-8.0/), 
 
-### [Mozilla](https://github.com/kubinka0505/auepa/wiki/Styles#Defaults)
+### [Mozilla](https://github.com/kubinka0505/auepa/wiki/Image-Styles#Defaults)
 
-### [Nintendo](https://github.com/kubinka0505/auepa/wiki/Styles#Unused)
+### [Nintendo](https://github.com/kubinka0505/auepa/wiki/Image-Styles#Unused)
 
 ### OpenMoji
 [`13.0`](https://emojipedia.org/openmoji/13.0/), [`12.3`](https://emojipedia.org/openmoji/12.3/), [`12.2`](https://emojipedia.org/openmoji/12.2/), [`12.0`](https://emojipedia.org/openmoji/12.0/), [`1.0`](https://emojipedia.org/openmoji/1.0/), 
 
-### [Roblox](https://github.com/kubinka0505/auepa/wiki/Styles#Openmoji)
+### [Roblox](https://github.com/kubinka0505/auepa/wiki/Image-Styles#Openmoji)
 
 ### Samsung
 [`2.5`](https://emojipedia.org/samsung/one-ui-2.5/), [`2.1`](https://emojipedia.org/samsung/one-ui-2.1/), [`2.0`](https://emojipedia.org/samsung/one-ui-2.0/), [`1.5`](https://emojipedia.org/samsung/one-ui-1.5/), [`1.0`](https://emojipedia.org/samsung/one-ui-1.0/), [`experience-9.5`](https://emojipedia.org/samsung/experience-9.5/), [`experience-9.1`](https://emojipedia.org/samsung/experience-9.1/), [`experience-9.0`](https://emojipedia.org/samsung/experience-9.0/), [`experience-8.5`](https://emojipedia.org/samsung/experience-8.5/), [`experience-8.1`](https://emojipedia.org/samsung/experience-8.1/), [`experience-8.0`](https://emojipedia.org/samsung/experience-8.0/), [`touchwiz-7.1`](https://emojipedia.org/samsung/touchwiz-7.1/), [`touchwiz-7.0`](https://emojipedia.org/samsung/touchwiz-7.0/), [`touchwiz-6.0`](https://emojipedia.org/samsung/touchwiz-6.0/), [`touchwiz-5.1`](https://emojipedia.org/samsung/touchwiz-5.1/), [`touchwiz-2.0`](https://emojipedia.org/samsung/touchwiz-2.0/)
 
-### [Slack](https://github.com/kubinka0505/auepa/wiki/Styles#Vendors)
+### [Slack](https://github.com/kubinka0505/auepa/wiki/Image-Styles#Vendors)
 
-### [Snapchat](https://github.com/kubinka0505/auepa/wiki/Styles#Vendors)
+### [Snapchat](https://github.com/kubinka0505/auepa/wiki/Image-Styles#Vendors)
 
 ### SoftBank
 [`2014`](https://emojipedia.org/softbank/2014/), [`2010`](https://emojipedia.org/softbank/2010/), [`2008`](https://emojipedia.org/softbank/2008/), [`2006`](https://emojipedia.org/softbank/2006/), [`2004`](https://emojipedia.org/softbank/2004/), [`2001`](https://emojipedia.org/softbank/2001/), [`2000`](https://emojipedia.org/softbank/2000/), [`1999`](https://emojipedia.org/softbank/1999/), [`1998`](https://emojipedia.org/softbank/1998/), [`1997`](https://emojipedia.org/softbank/1997/)
 
-### [Telegram](https://github.com/kubinka0505/auepa/wiki/Styles#Vendors)
+### [Telegram](https://github.com/kubinka0505/auepa/wiki/Image-Styles#Vendors)
 
 ### Twitter
 [`13.0.1`](https://emojipedia.org/twitter/twemoji-13.0.1/), [`13.0`](https://emojipedia.org/twitter/twemoji-13.0/), [`12.1.6`](https://emojipedia.org/twitter/twemoji-12.1.6/), [`12.1.5`](https://emojipedia.org/twitter/twemoji-12.1.5/), [`12.1.4`](https://emojipedia.org/twitter/twemoji-12.1.4/), [`12.1.3`](https://emojipedia.org/twitter/twemoji-12.1.3/), [`12.1`](https://emojipedia.org/twitter/twemoji-12.1/), [`12.0`](https://emojipedia.org/twitter/twemoji-12.0/), [`11.4`](https://emojipedia.org/twitter/twemoji-11.4/), [`11.3`](https://emojipedia.org/twitter/twemoji-11.3/), [`11.2`](https://emojipedia.org/twitter/twemoji-11.2/), [`11.1`](https://emojipedia.org/twitter/twemoji-11.1/), [`11.0`](https://emojipedia.org/twitter/twemoji-11.0/), [`2.7`](https://emojipedia.org/twitter/twemoji-2.7/), [`2.6`](https://emojipedia.org/twitter/twemoji-2.6/), [`2.5`](https://emojipedia.org/twitter/twemoji-2.5/), [`2.4`](https://emojipedia.org/twitter/twemoji-2.4/), [`2.3`](https://emojipedia.org/twitter/twemoji-2.3/), [`2.2.3`](https://emojipedia.org/twitter/twemoji-2.2.2/), [`2.2.2`](https://emojipedia.org/twitter/twemoji-2.2.2/), [`2.2.1`](https://emojipedia.org/twitter/twemoji-2.2.1/), [`2.2`](https://emojipedia.org/twitter/twemoji-2.2/), [`2.1.2`](https://emojipedia.org/twitter/twemoji-2.1.2/), [`2.1`](https://emojipedia.org/twitter/twemoji-2.1/), [`2.0`](https://emojipedia.org/twitter/twemoji-2.0/), [`1.0`](https://emojipedia.org/twitter/twemoji-1.0/), 
